@@ -495,8 +495,8 @@ footer div {
 #materialIcons {
 
     position: static;
-    bottom: 0.9rem;
-    right: 0.5rem;
+    bottom: 0.5rem;
+    right: 0.2rem;
     font-size: 35px;
     display: inline-flex;
     align-items: center;
