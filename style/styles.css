@@ -113,7 +113,7 @@ width:200px;
 
 
 .menu li a {
-    color: white;
+    color: black;
     padding-right: 10px;
 }
 
@@ -141,9 +141,9 @@ display: none;
 
 .menubars div {
 
-    color: white;
+    color: black;
     font-size: 22px;
-    background-color: #468BC6;
+    background-color: white;
     border-radius: 50%;
     height: 40px;
     width: 40px;
