@@ -40,7 +40,8 @@ a:active    {
 -->
 p    {
     margin-bottom: 7px;
-   
+   
+
      }
 
 
@@ -50,7 +51,8 @@ p    {
       }
 
 
-.header {
+.header {
+
      width: 100%;
      margin-bottom: 20px;
      margin-top:0;
@@ -58,14 +60,15 @@ p    {
      position: relative;
      right:0;
      top: 0;
-     }
+
+     }
 
 
 nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #468BC6;
+    background-color: white;
     padding-right: 5%;
     padding-left: 5%;
     width: 100%;
@@ -224,7 +227,8 @@ display: none;
 }
 
 .sizebar ul {
-padding: 10px 0;
+padding: 10px 0;
+
 }
 
 
@@ -559,7 +563,8 @@ footer p {
 background-color: white;
 }
 .social-media li a img {
-
+
+
     box-shadow:none;
     border-radius: 50%;
     height: 32px;
@@ -949,7 +954,8 @@ padding-top: 20px;
 
 
    .prof-infor {
-
+
+
     display: flex;
     flex-wrap: wrap;
     align-items: top;
@@ -958,7 +964,8 @@ padding-top: 20px;
     width: 100%;
     max-width:600px;
     background-color:rgb(255, 250, 250);
-    padding: 0;
+    padding: 0;
+
     margin-bottom: 20px;
     margin-top: 15px;
     
@@ -1058,7 +1065,8 @@ align-items: center;
 
 
    
-
+
+
  @media only screen and (max-width: 902px) {
    
     .menus{
@@ -1066,7 +1074,8 @@ align-items: center;
     }
    .mu {
     flex-basis: 45%;
-   }
+   }
+
    
    .grids {
 
@@ -1274,7 +1283,8 @@ section {
 .about {
     flex-direction: column-reverse;
 }
-
+
+
 .select ul {
 max-width: 600px;
 }
