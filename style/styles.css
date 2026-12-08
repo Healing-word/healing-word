@@ -196,7 +196,7 @@ display: none;
     display: grid;
     grid-template-columns: 1fr 1fr;
     column-gap: 25px;
-    row-gap: 5px;
+    row-gap: 0;
     border-right: 1px solid #cccccc;
     padding-right: 30px;
     margin-right: 30px;
