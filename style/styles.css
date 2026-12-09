@@ -184,6 +184,10 @@ display: none;
 
     width: 29px;
 }
+.pro img {
+
+    width: 100%;
+}
 .opini {
 
     text-align: start;
