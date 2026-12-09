@@ -185,7 +185,9 @@ display: none;
     width: 29px;
 }
 .pro img {
-
+    margin-top: ;
+    aspect-ratio: 8/8;
+    object-fit: cover;
     width: 100%;
 }
 .opini {
