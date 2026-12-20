@@ -488,7 +488,8 @@ p {
 footer {
 
     padding: 40px;
-    background-color: #468BC6;
+    background-color: rgb(101, 200, 218); 
+    #468BC6;
 
 }
 
