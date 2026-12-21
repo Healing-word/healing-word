@@ -20,7 +20,7 @@ body {
 
     font-family: "Founders Grotesk", sans-serif;
   <!-- font-family: "Inter", sans-serif;
-    font-family: 'spectral', serif;-->
+    font-family: 'spectral', serif;     #468BC6;-->
     color: #2c2c2b;
     overflow-x: hidden;
      }
@@ -488,8 +488,8 @@ p {
 footer {
 
     padding: 40px;
-    background-color: rgb(101, 200, 218); 
-    #468BC6;
+    background-color: #F8F8F8;
+
 
 }
 
