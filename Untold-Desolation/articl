@@ -42,9 +42,11 @@
 
          
 <ul style="text-align: center;" class="social-media">
-      
+      
+
       <li><a href=""><img src="pictures/icons8-twitter-48.png" alt=""></a></li>
-      <li><a href="https://www.facebook.com/michael.kuanydut"><img src="pictures/faces.PNG" alt=""></a></li>
+      <li><a href="https://www.facebook.com/michael.kuanydut"><img src="pictures/faces.PNG" alt=""></a></li>
+
       <li><a href="https://www.facebook.com/profile.php?id=100083376730661"><img src="pictures/wasap.PNG" alt=""></a></li>
       <i class="fa-brands fa-facebook-f"></i>
       
@@ -84,10 +86,85 @@
       </div>
     
 
-     </nav>
+     </nav>
+
 
   </section>
 
+<nav>
+<p style="font-size: 29px; padding-left: 7px; font-weight:700; margin-top: 0; "><a style="color: ; font-family: "Cooper Black", Georgia, serif;" href="/"> Untold Desolation</a></p>
+    <!--     
+<div style="font-family: 'Bodoni Moda', serif; font-size: 18.5px; background-color: white; text-align: center; font-weight: 700; font-weight: 700; color: black;" ><a style="color: white;" href="/"><h2 >Untold</h2>
+
+<h5 style="font-size: 17px; padding-top: 0; margin-top: 0; ">Desolation</h5>
+</a>
+</div>
+--> 
+    
+      <ul class="menus">
+
+
+          <li><a href="/">HOME</a></li>
+          <li><a href="/about/">ABOUT US</a></li>
+          <li><a href="/contact/">CONTACT US</a></li>
+          <li><a href="/submissions/">SUBMIT</a></li>
+
+       
+<!--
+<ul style="text-align: center;" class="social-media">
+      
+
+      <li><a href=""><img src="pictures/icons8-twitter-48.png" alt=""></a></li>
+      <li><a href="https://www.facebook.com/michael.kuanydut"><img src="pictures/faces.PNG" alt=""></a></li>
+
+      <li><a href="https://www.facebook.com/profile.php?id=100083376730661"><img src="pictures/wasap.PNG" alt=""></a></li>
+      <i class="fa-brands fa-facebook-f"></i>
+      
+    </ul>
+   --> 
+
+        </ul>
+
+
+      <div class="menubars">
+        <input type="checkbox" id="bar" class="menu-par">
+       <label for="bar" class="bars">
+         <div >
+           <h2 style="color: black; padding-bottom: 10px;">≡</h2>
+         </div>
+        </label>
+
+        
+
+       <ul class="menu">
+         <input type="checkbox" id="bar" class="menu-par">
+         <label for="bar" class="bars">
+          <img src="pictures/menubar.png">
+          <h1 style="font-size: 36px; ">←</h1>
+         </label>
+         
+          <li><a href="/"><h3>HOME</h3><hr style="border: none; height: 2px; background-color: white;"></a></li>
+          <li><a href="/about/"><h3>ABOUT US</h3><hr style="border: none; height: 2px; background-color: white;"></a></li>
+          <li><a href="/contact/"><h3>CONTACT US</h3><hr style="border: none; height: 2px; background-color: white;"></a></li>
+          <li><a href="/submissions/"><h3>SUBMIT</h3><hr style="border: none; height: 2px; background-color: white;"></a></li>
+          
+        
+
+         
+        
+        </ul>
+  <!--  
+<div style="font-size: 26px; padding-left: 7px; font-weight:700; margin-top: 0; "><a style="color: ; font-family: "Cooper Black", Georgia, serif;" href="/"> Untold Desolation</a> </div>
+         
+<div> class="hoo" style="width: 120px;">    
+             <a style="color: ;" href="/">    <img src="/images/logo-ud.png"> </a>
+    </div> 
+         
+     <div class="hoo" style="width: 21px;">
+     <a style="color: ;" href="/">    <img src="/images/home.svg"> </a>
+    </div>
+          -->
+     </nav>
 
  
 
@@ -110,7 +187,8 @@
 <br>
 <ul class="social-media">
       <li><a href="https://www.facebook.com/michael.kuanydut"><img src="pictures/faces.PNG" alt=""></a></li>
-      <li><a href="https://x.com/i/status/2069793080409014315"><img src="pictures/icons8-twitter-48.png" alt=""></a></li>
+      <li><a href="https://x.com/i/status/2069793080409014315"><img src="pictures/icons8-twitter-48.png" alt=""></a></li>
+
       <li><a href="https://www.facebook.com/100007827008419/posts/4470826796521510/?app=fbl"><img src="pictures/wasap.PNG" alt=""></a></li>
       <i class="fa-brands fa-facebook-f"></i>
       
@@ -135,7 +213,8 @@
 <p>Please, don’t die for my sake he added, taking the rope from my hands. He let me sit down on the grass, and sat besides me.</p>
 
 
-<p>I don’t know whyYou really longing 
+<p>I don’t know why
+You really longing 
 to die my darling brother. he said.  But for my sake, please, don’t die.</p>
 
 <p>He huge me and hold me tight on his chest. I wish he would never let me go again.</p>
@@ -186,7 +265,8 @@ to die my darling brother. he said.  But for my sake, please, don’t die.</p>
 
  </div>
 
-
+
+
    </section>
 
 
@@ -207,17 +287,20 @@ to die my darling brother. he said.  But for my sake, please, don’t die.</p>
 <br>
 
 <p><a href="#">Coming home to get risk| Michael Kuany Dut | Poetry </a></p>
-
+
+
     
     <hr style="border: none; height: 2px; background-color: rgb(243, 238, 238);">
     <br>
 
-<p><a href="#">Death days are coming when no one would escape | Peter Leek Dut| Fiction </a></p>
+<p><a href="#">Death days are coming when no one would escape | Peter Leek Dut| Fiction </a></p>
+
     
     <hr style="border: none; height: 2px; background-color: rgb(243, 238, 238);">
     <br>
 
-    <p><a href="#">Dark dawn | Mark Lueth | Essay </a></p>
+    <p><a href="#">Dark dawn | Mark Lueth | Essay </a></p>
+
     
  <br>
 
@@ -227,7 +310,8 @@ to die my darling brother. he said.  But for my sake, please, don’t die.</p>
       
       <li><div style="width: ;"><h3>Follow Us:</h3></div></li>
       <li><a href=""><img src="pictures/icons8-twitter-48.png" alt=""></a></li>
-      <li><a href="https://www.facebook.com/michael.kuanydut"><img src="pictures/faces.PNG" alt=""></a></li>
+      <li><a href="https://www.facebook.com/michael.kuanydut"><img src="pictures/faces.PNG" alt=""></a></li>
+
       <li><a href="https://www.facebook.com/profile.php?id=100083376730661"><img src="pictures/wasap.PNG" alt=""></a></li>
       <i class="fa-brands fa-facebook-f"></i>
       
@@ -247,7 +331,8 @@ to die my darling brother. he said.  But for my sake, please, don’t die.</p>
  
 
   <section class="footer-info">
-      
+      
+
    <div>
 <hr style="border: none; height: 2px; background-color: rgb(243, 238, 238);">
 <br>
@@ -256,7 +341,8 @@ to die my darling brother. he said.  But for my sake, please, don’t die.</p>
       
       
       <li><a href=""><img src="pictures/icons8-twitter-48.png" alt=""></a></li>
-      <li><a href="https://www.facebook.com/michael.kuanydut"><img src="pictures/faces.PNG" alt=""></a></li>
+      <li><a href="https://www.facebook.com/michael.kuanydut"><img src="pictures/faces.PNG" alt=""></a></li>
+
       <li><a href="https://www.facebook.com/profile.php?id=100083376730661"><img src="pictures/wasap.PNG" alt=""></a></li>
       <i class="fa-brands fa-facebook-f"></i>
       
@@ -272,7 +358,8 @@ to die my darling brother. he said.  But for my sake, please, don’t die.</p>
    </ul>
 
      
-    <ul>
+    <ul>
+
   
    </ul>
   
