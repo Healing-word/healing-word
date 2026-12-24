@@ -68,7 +68,7 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #F8F8F8;
+    background-color: #468BC6;;
     padding-right: 5%;
     padding-left: 5%;
     width: 100%;
@@ -142,7 +142,7 @@ display: none;
 
 .menubars div {
 
-    color: black;
+    color: #468BC6;
     font-size: 20px;
     background-color:   #F8F8F8;
     border-radius: 50%;
