@@ -68,7 +68,7 @@ nav {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    background-color: #263A35
+    background-color: #263A35;
     padding-right: 5%;
     padding-left: 5%;
     width: 100%;
@@ -144,7 +144,7 @@ display: none;
 
     color: #494949;
     font-size: 20px;
-    background-color: #F5F1E8;
+    background-color: #263A35;
     border-radius: 50%;
     height: 40px;
     width: 40px;
